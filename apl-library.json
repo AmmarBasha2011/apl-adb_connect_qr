@@ -1,0 +1,20 @@
+{
+  "name": "adb_connect_qr",
+  "package": "adb-connect-qr",
+  "version": "1.0.0",
+  "title": "مكتبة adb_connect_qr للغة APL",
+  "description": "مكتبة adb_connect_qr للغة APL. كلمات عربية للغة APL تلف حزمة adb_connect_qr.",
+  "entry": "adb_connect_qr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adb-connect-qr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adb_connect_qr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adb_connect_qr"
+}
