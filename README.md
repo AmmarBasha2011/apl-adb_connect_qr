@@ -1,3 +1,5 @@
+Last updated: 2026-12-29
+
 # مكتبة adb_connect_qr للغة APL
 
 مكتبة adb_connect_qr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `adb_connect_qr`.
